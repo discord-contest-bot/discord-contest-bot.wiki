@@ -7,8 +7,8 @@ The central aspect of this bot is getting problems. You can do this with the com
 
 Some finer points:
 
-*To randomize the problem number, year, or subject, do not specify.
-*For abbreviations of subject categories, if using one letter doesn't work, use two letters to see if it works.
+* To randomize the problem number, year, or subject, do not specify.
+* For abbreviations of subject categories, if using one letter doesn't work, use two letters to see if it works.
 
 ## General Commands
 In order to use a command, you can use 
