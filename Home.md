@@ -1,0 +1,17 @@
+Welcome to the discord-contest-bot wiki!
+
+## Note: work in progress
+
+## Getting problems
+The central aspect of this bot is getting problems. You can do this with the command `[prefix]` followed by the competition name or alias, year, and problem number. If there are additional arguments (for example, HMMT subject tests and ISL subject categories) then they go in between the year and problem number.
+
+For abbreviations of subject categories, if using one letter doesn't work, use two letters to see if it works.
+
+## General Commands
+In order to use a command, you can use 
+`[prefix] [command] [arguments]` or substitute a ping for the prefix if you forget it.
+
+* `contests`
+
+You can use this to see the full list of all available contests. React with the left or right arrows to browse the other pages (yes, there are that many contests!) In the list, you will see the alias of all competitions. Any of the keywords listed can be used to request problems.
+
