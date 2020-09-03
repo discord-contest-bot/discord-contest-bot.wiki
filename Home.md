@@ -5,6 +5,16 @@ Welcome to the discord-contest-bot wiki!
 ## What is Contest Bot?
 
 Contest Bot is a Discord Bot dedicated to making math competition problems easily accessible and encourage collaboration between avid mathematicians. It was created and is being developed by [our team](https://github.com/discord-contest-bot/).
+
+## What can Contest Bot do?
+
+Contest Bot is truly one of the best resources a math competitor can have in their discord server. It can:
+* Give you images rendered from LaTeX from almost any math competition you can think of,
+* Provide you with the AoPS thread for the problem, and even
+* Provide the raw LaTeX code for the problem for your own requirements.
+
+If a contest is not supported by Contest Bot, simply join our [support server](https://discord.gg/C2sYVGb) and we will add it for you **_instantly!_**
+
 ## Getting problems
 The central aspect of this bot is getting problems. You can do this with the command `[prefix]` followed by the competition name or alias, year, and problem number. If there are additional arguments (for example, HMMT subject tests and ISL subject categories) then they go in between the year and problem number. 
 
