@@ -4,7 +4,7 @@ Welcome to the discord-contest-bot wiki!
 
 ## What is Contest Bot?
 
-Contest Bot is a Discord Bot dedicated to making math competition problems easily accessible and encourage collaboration between avid mathematicians. It was created and is being developed by [our team](https://github.com/discord-contest-bot/).
+Contest Bot is a Discord Bot dedicated to making math competition problems easily accessible and encourage collaboration between avid mathematicians. It was created and is being developed by [our team](https://github.com/discord-contest-bot/). Check out the [Contest Bot Website!](https://cryptic-hamlet-37911.herokuapp.com/)
 
 ## What can Contest Bot do?
 
