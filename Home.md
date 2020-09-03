@@ -15,6 +15,10 @@ Contest Bot is truly one of the best resources a math competitor can have in the
 
 If a contest is not supported by Contest Bot, simply join our [support server](https://discord.gg/C2sYVGb) and we will add it for you **_instantly!_**
 
+## How can I use Contest Bot?
+
+It's really simple! All you need to do is invite Contest Bot to a discord server by clicking on [this link!](https://cryptic-hamlet-37911.herokuapp.com/invite)
+
 ## Getting problems
 The central aspect of this bot is getting problems. You can do this with the command `[prefix]` followed by the competition name or alias, year, and problem number. If there are additional arguments (for example, HMMT subject tests and ISL subject categories) then they go in between the year and problem number. 
 
