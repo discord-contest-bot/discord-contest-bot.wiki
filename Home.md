@@ -13,7 +13,7 @@ Contest Bot is truly one of the best resources a math competitor can have in the
 * Provide you with the AoPS thread for the problem, and even
 * Provide the raw LaTeX code for the problem for your own requirements.
 
-If a contest is not supported by Contest Bot, simply join our [support server](https://discord.gg/C2sYVGb) and we will add it for you **_instantly!_**
+If a contest is not supported by Contest Bot, you can use the `suggest contest` command, or simply join our [support server](https://discord.gg/C2sYVGb) and we will add it for you **_instantly!_**
 
 ## How can I use Contest Bot?
 
@@ -40,4 +40,10 @@ Here are some of Contest Bot's other commands:
 
 You can use this to see the full list of all available contests. React with the left or right arrows to browse the other pages (yes, there are that many contests!) In the list, you will see the alias of all competitions. Any of the keywords on the same line as the contest name can be used as aliases to request problems.
 
+* `suggest contest`
 
+This command is used if you want to suggest a contest that isn't already supported by Contest Bot. Just follow the prompts given by the bot, and soon you will be able to request problems from that contest!
+
+* `bug reports [content]`
+
+If there is an issue with Contest Bot, use this command to tell us. Please be detailed, so that we know exactly what's bothering you.
