@@ -1,0 +1,1 @@
+Invite me! I'll join your server if you click [here](https://discord.com/api/oauth2/authorize?client_id=746943730510200893&permissions=100416&scope=bot).
