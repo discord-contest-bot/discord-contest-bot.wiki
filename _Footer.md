@@ -1,1 +1,1 @@
-![Mu](https://cdn.onlinewebfonts.com/svg/img_533931.png| height=100) Contest Bot
+![Mu](https://cdn.onlinewebfonts.com/svg/img_533931.png | height=100) Contest Bot
